@@ -3,12 +3,12 @@
 <img src="assets/banner.svg" alt="Renan Bittencourt — AI Engineering" width="100%" />
 
 <!-- Replace assets/profile-placeholder.svg with assets/profile.jpg after uploading your photo. -->
-<img src="assets/1f95df3d-e3d2-42ec-a130-6f0272635918-photoaidcom-cropped.png" alt="Profile photo" width="132" />
+<!-- <img src="assets/1f95df3d-e3d2-42ec-a130-6f0272635918-photoaidcom-cropped.png" alt="Profile photo" width="132" /> -->
 
 ### Building intelligent systems, from experimentation to application.
 
 <!-- Replace YOUR-LINKEDIN-SLUG with your actual LinkedIn profile slug. -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-SLUG/) [![GitHub](https://img.shields.io/badge/GitHub-Repositories-21262D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RenanNB360?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/renan-bittencourt-26baa6203/) [![GitHub](https://img.shields.io/badge/GitHub-Repositories-21262D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RenanNB360?tab=repositories)
 
 [About](#about-me) · [Expertise](#technical-expertise) · [Stack](#technology-stack) · [Projects](#featured-projects) · [Explorer](#repository-explorer)
 
